@@ -12,6 +12,22 @@
 
 # Substance
 
+## v2.3.0 — One launcher for future updates
+
+### Substance Hub 1.0.0
+
+- Download **SubstanceHub.exe** once. Keep opening the same file after future Hub updates.
+- See the installed plugin, Hub version and latest published plugin separately. Click the latest version for release notes.
+- Choose **Update** to download the plugin directly. Choose **Update Hub** when a launcher upgrade is available. The new Hub must pass a startup check before it becomes the preferred version.
+- Turn on **Auto-update plugin** to update an existing installation when the Hub checks with Schedule I closed. It starts off and turns off after rollback or removal.
+- The Hub checks the release signature and SHA-256 download hashes. It keeps the previous plugin for **Undo update**. Installed games still launch offline.
+
+### Upgrading from 2.2.x
+
+Download the new launcher once and use **Update**. Your existing game folder, saves and plugin settings stay in place. The Windows EXE itself has no Authenticode signature.
+
+---
+
 ## v2.2.1 — Permanent removal
 
 - **Remove Substance** now deletes the recognized plugins, settings, custom banners and all Substance and SoloDesk backups in the selected game folder. This includes copies of saves and archived mods. Deletion bypasses the Recycle Bin.

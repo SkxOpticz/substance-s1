@@ -6,11 +6,11 @@
 
 <p align="center">
   A keyboard-controlled in-game menu and Windows Hub for Schedule I.<br>
-  <strong>v2.2.1</strong> &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; Steam build <code>27661134</code>
+  <strong>v2.3.0</strong> &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; Steam build <code>27661134</code>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/SkxOpticz/substance-s1/releases/download/v2.2.1/Substance-2.2.1-Setup.exe">Download v2.2.1 for Windows</a></strong>
+  <strong><a href="https://github.com/SkxOpticz/substance-s1/releases/latest/download/SubstanceHub.exe">Download Substance Hub for Windows</a></strong>
   &nbsp; · &nbsp; <a href="https://github.com/SkxOpticz/substance-s1/releases/latest">Latest release</a>
   &nbsp; · &nbsp; <a href="changelog.md">Changelog</a>
   &nbsp; · &nbsp; <a href="https://discord.gg/QckJmXcDfv">Discord</a>
@@ -18,7 +18,7 @@
 
 **Substance** (formerly SoloDesk) puts player settings, inventory, travel, world controls and more in one menu. Use the Hub to install the plugin, launch the game, check for updates and manage backups. Once your save loads, press <kbd>Insert</kbd> to open the menu.
 
-**New in 2.2.1** — Remove Substance now permanently deletes plugin files and backups. Clean leftovers removes files left behind by older uninstalls. Both skip the Recycle Bin.
+**New in 2.3.0** — Keep one launcher for future updates. The Hub verifies each release, downloads the plugin and backs up the current version. Automatic plugin updates are optional.
 
 [Install](#installation) · [Controls](#controls) · [Features](#menu-guide) · [Co-op](#private-co-op) · [Banners](#custom-banners) · [Updates](#updates-and-removal) · [Help](#troubleshooting)
 
@@ -27,10 +27,10 @@
 You need **Windows x64**, **.NET Framework 4.8** and the Steam **IL2CPP** build of Schedule I listed above. The Hub can set up BepInEx 6 and the required Unity files during installation. Allow internet access for those downloads.
 
 > [!IMPORTANT]
-> Back up your saves before installing. This is an unsigned test build. Keep security protections enabled and check the download before running it.
+> Back up your saves before installing. The Windows EXE has no Authenticode signature. The Hub checks its own signed release manifest for subsequent downloads. Keep security protections enabled and check the download before running it.
 
-1. Close Schedule I. From [the v2.2.1 release](https://github.com/SkxOpticz/substance-s1/releases/tag/v2.2.1), download **`Substance-2.2.1-Setup.exe`** under **Assets**. Automatic GitHub archives contain the public release files only.
-2. Save the EXE somewhere you can keep it. Open it to launch **Substance Hub**. Check the game folder, or use **Browse** to select `Schedule I.exe` beside `Schedule I_Data`.
+1. Close Schedule I. From [the v2.3.0 release](https://github.com/SkxOpticz/substance-s1/releases/tag/v2.3.0), download **`SubstanceHub.exe`** under **Assets**. The EXE includes the plugin. You do not need to install the DLL or manifest files separately.
+2. Keep the EXE in a writable folder outside the game. If you have a 2.2.x installer, switch to this launcher once. Open it to launch **Substance Hub**. Check the game folder, or use **Browse** to select `Schedule I.exe` beside `Schedule I_Data`.
 3. Choose **Install** for a new installation or **Update** for a recognized older version. Confirm the destination and wait for the Hub to finish.
 4. Choose **Start game** or launch from Steam. The first launch can take a few minutes. Look for **Substance injected** at the title menu.
 5. Load a save, wait for your character to appear, turn on Num Lock and press <kbd>Insert</kbd>.
@@ -38,18 +38,18 @@ You need **Windows x64**, **.NET Framework 4.8** and the Steam **IL2CPP** build 
 **Try it first** — Open **Tools → Show frame rate**. Choose **Hide frame rate** to turn it off. This lets you test the menu without changing your balance or inventory.
 
 <details>
-<summary><strong>Verify the v2.2.1 download with SHA-256</strong></summary>
+<summary><strong>Verify the v2.3.0 download with SHA-256</strong></summary>
 
-Download [SHA256SUMS.txt](https://github.com/SkxOpticz/substance-s1/releases/download/v2.2.1/SHA256SUMS.txt) from the same release. Open PowerShell in the folder containing the EXE and run
+Download [SHA256SUMS.txt](https://github.com/SkxOpticz/substance-s1/releases/download/v2.3.0/SHA256SUMS.txt) from the same release. Open PowerShell in the folder containing the EXE and run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Substance-2.2.1-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\SubstanceHub.exe'
 ```
 
-The v2.2.1 executable should match this value, ignoring letter case.
+The v2.3.0 executable should match this value, ignoring letter case.
 
 ```text
-54ecf5f2eca28e7fd9bb2aa158c82ada5ac303ed6a6b14ef117a70cc7ef4fc1c
+9cdd9c1b65a72f879e43d2faf1f6227dee3f4f4d1afd4cb3bf9acff309e2846e
 ```
 
 If it differs, stop and download the file again from the release page. A match confirms that your copy matches the published file. It does not establish that the program is safe.
@@ -136,17 +136,19 @@ Your selection survives restarts. If you upgraded from SoloDesk, copy any person
 ## Updates and removal
 
 <p align="center">
-  <img src="assets/readme/hub.png" width="746" alt="Substance Hub showing installed version 2.1.0 and version 2.2.0 available locally and on GitHub">
+  <img src="assets/readme/hub.png" width="746" alt="Substance Hub with the Update button and optional automatic plugin updates">
 </p>
 
-*Hub screenshot from v2.2.0. Update installs the version bundled with the open Hub.*
+*The Hub and plugin have separate version numbers. Click the latest version for the release summary.*
 
-**Installed** identifies the plugin in your selected game folder. **This Hub** shows the version bundled in the EXE. **Latest on GitHub** compares [version.txt](version.txt) with the latest supported release tag at startup and on Refresh. It displays the higher valid version.
+**Installed** shows the plugin in your game folder. **Hub version** identifies the launcher. **Latest on GitHub** comes from the signed release manifest. The Hub checks at startup and when you press **F5**. If the network is unavailable, you can still launch an installed game.
 
 | Goal | What to do |
 | --- | --- |
-| Install a newer release | Close Schedule I. Use **View release** or **View on GitHub**, download the new setup EXE and open it. Choose **Update**. |
-| Find a newer local installer | Choose **Show new setup** and review the EXE in the folder that opens. |
+| Update Substance | Close Schedule I and choose **Update**. Confirm the release summary. Only the plugin is downloaded when the Hub is current. |
+| Update the Hub | Choose **Update Hub** to verify and restart the new launcher. Keep opening your original EXE. If the game still needs an update, choose **Update** after the restart. |
+| Enable automatic plugin updates | Check **Auto-update plugin** for this game folder. It runs when the Hub checks with the game closed. Undoing an update or removing the plugin disables it. |
+| Check a rejected download | Press **F5** to retry. The Hub refuses an invalid signature, unexpected file hash or older release metadata. |
 | Roll back an update | Choose **Undo update** when a matching plugin backup exists. Your current saves stay in place. |
 | Remove Substance | **Remove Substance** permanently deletes the plugin, settings, custom banners and all Substance and SoloDesk backups, including save copies and archived mods. Current saves, shared loader files and other installed plugins stay in place. |
 | Clean up an old uninstall | Choose **Clean leftovers** to delete remaining settings and backups. |

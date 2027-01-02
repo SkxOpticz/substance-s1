@@ -1,11 +1,11 @@
-SUBSTANCE 2.2.1  |  Schedule I
+SUBSTANCE 2.3.0  |  Schedule I
 Windows x64  /  Steam build 27661134  /  .NET Framework 4.8
 
 GET STARTED
 
-1. Extract the ZIP to a folder you can keep. Close Schedule I and back
+1. Save SubstanceHub.exe in a folder you can keep. Close Schedule I and back
    up your saves before installing or updating.
-2. Open Substance-2.2.1-Setup.exe. This is Substance Hub. Check that it
+2. Open SubstanceHub.exe. This is Substance Hub. Check that it
    found your game folder. Use Browse to select Schedule I.exe if needed.
 3. Choose Install or Update and confirm the location. A fresh install
    may need internet access to download the loader and supporting files.
@@ -37,10 +37,14 @@ Clients lists NPC customers and prospects.
 
 UPDATES AND REMOVAL
 
-The footer link opens https://github.com/SkxOpticz/substance-s1 directly.
-The Hub checks version.txt and GitHub Releases at startup and on Refresh.
-Use View release or View on GitHub to find a newer download. Update installs
-the version bundled with the EXE you opened.
+Keep opening the same SubstanceHub.exe. Update downloads the signed
+release information and checks the plugin before installing it.
+Click the latest version to read the release summary. Update Hub
+downloads and restarts the launcher when a new Hub version is available.
+
+Auto-update plugin is optional and off by default. It applies only to
+the selected installation when the Hub checks for updates with the game
+closed. Undo update disables it. You can play offline after installation.
 
 REMOVAL IS PERMANENT
 
@@ -55,7 +59,7 @@ To restore the original loader, use Backups before permanent removal.
 Restoring the loader archives active plugins and may disable other mods.
 Review any files you want to keep before deleting the archive.
 
-This unsigned test build has not been independently cleared. Keep security
+This Windows application is not Authenticode-signed and has not been independently cleared. Keep security
 protections enabled. Check the download against its SHA-256 file on the release
 page before installing. SHA256SUMS.txt covers the Hub EXE.
 
