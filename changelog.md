@@ -12,9 +12,19 @@
 
 # Substance
 
+## v2.2.1 — Permanent removal
+
+- **Remove Substance** now deletes the recognized plugins, settings, custom banners and all Substance and SoloDesk backups in the selected game folder. This includes copies of saves and archived mods. Deletion bypasses the Recycle Bin.
+- **Clean leftovers** clears files from older uninstalls even when the plugin is already gone.
+- **Backups → Restore original loader** is now separate. Use it before permanent removal if you need the old loader.
+- The Hub checks for locked files and linked folders before deletion, then checks for remaining files. Other installed mods and active game saves stay in place.
+- Verified upgrade from v2.2.0, rollback, reinstall and removal in isolated copies of the game directory.
+
+---
+
 ## v2.2.0 — Online Player Management & GitHub Integration
 
-**Status:** Unreleased
+**Status:** Released
 
 ### Added
 - Added a dedicated **Online Players** category.
@@ -636,4 +646,3 @@ Always maintain a backup of your save files before installing or updating Substa
 **[Discord](https://discord.gg/QckJmXcDfv)** • **[Latest Release](https://github.com/SkxOpticz/substance-s1/releases/latest)** • **[Report an Issue](https://github.com/SkxOpticz/substance-s1/issues)**
 
 *Substance — Formerly SoloDesk.*
-```

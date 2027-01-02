@@ -1,11 +1,11 @@
-SUBSTANCE 2.2.0  |  Schedule I
+SUBSTANCE 2.2.1  |  Schedule I
 Windows x64  /  Steam build 27661134  /  .NET Framework 4.8
 
 GET STARTED
 
 1. Extract the ZIP to a folder you can keep. Close Schedule I and back
    up your saves before installing or updating.
-2. Open Substance-2.2.0-Setup.exe. This is Substance Hub. Check that it
+2. Open Substance-2.2.1-Setup.exe. This is Substance Hub. Check that it
    found your game folder. Use Browse to select Schedule I.exe if needed.
 3. Choose Install or Update and confirm the location. A fresh install
    may need internet access to download the loader and supporting files.
@@ -37,17 +37,27 @@ Clients lists NPC customers and prospects.
 
 UPDATES AND REMOVAL
 
-The Hub checks SkxOpticz/substance-s1 on GitHub at startup and on Refresh.
+The footer link opens https://github.com/SkxOpticz/substance-s1 directly.
+The Hub checks version.txt and GitHub Releases at startup and on Refresh.
 Use View release or View on GitHub to find a newer download. Update installs
 the version bundled with the EXE you opened.
 
-Remove Substance only keeps the loader, other plugins and saves in place.
-Restore original loader can remove other mods. Undo update restores a
-previous plugin when a matching backup exists. It does not roll back saves.
+REMOVAL IS PERMANENT
+
+Close the game and check the selected folder. Remove Substance deletes
+the plugin, settings, custom banners and everything in Substance-Backups
+and SoloDesk-Backups, including archived mods and saved game copies.
+This skips the Recycle Bin. Choose No to cancel. Current saves, the
+shared loader and other installed plugins stay in place.
+
+If you already uninstalled, choose Clean leftovers to delete old files.
+To restore the original loader, use Backups before permanent removal.
+Restoring the loader archives active plugins and may disable other mods.
+Review any files you want to keep before deleting the archive.
 
 This unsigned test build has not been independently cleared. Keep security
-protections enabled. Check the ZIP against the SHA-256 file on the release
-page before installing. SHA256SUMS.txt inside the ZIP covers the Hub EXE.
+protections enabled. Check the download against its SHA-256 file on the release
+page before installing. SHA256SUMS.txt covers the Hub EXE.
 
 Releases   https://github.com/SkxOpticz/substance-s1/releases
 Support    https://discord.gg/QckJmXcDfv
